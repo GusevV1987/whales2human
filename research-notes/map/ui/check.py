@@ -59,6 +59,7 @@ with sync_playwright() as test:
                 "447",
                 "455",
                 "499",
+                "648",
             )
             for r in items
         )

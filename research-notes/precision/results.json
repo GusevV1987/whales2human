@@ -1,0 +1,315 @@
+{
+  "abstain": {
+    "clipped": 8,
+    "ok": 39,
+    "split": 3
+  },
+  "audit_sha256": "7269ecd95a238b750076505dd2659606818e4dfbe242fcb9206c251cc40ea831",
+  "base": "coarse_not_fine",
+  "bias": {
+    "baseline": {
+      "median_ms": 2.367,
+      "n": 19,
+      "q25_ms": 1.242,
+      "q75_ms": 5.6,
+      "within_15ms": 15,
+      "within_2ms": 7,
+      "within_3ms": 13
+    },
+    "corrected": {
+      "median_ms": 1.583,
+      "n": 19,
+      "q25_ms": 0.637,
+      "q75_ms": 5.575,
+      "within_15ms": 15,
+      "within_2ms": 11,
+      "within_3ms": 13
+    },
+    "n": 19,
+    "sharper": null
+  },
+  "blocks": [
+    "unresolved:bias",
+    "unresolved:later"
+  ],
+  "chance_inside": 0.125,
+  "control_abstain": {
+    "clipped": 7,
+    "split": 1
+  },
+  "control_bar": true,
+  "far_abstain": {
+    "clipped": 3,
+    "split": 7
+  },
+  "far_bar": false,
+  "far_null": {
+    "median_ms": 23.567,
+    "n": 40,
+    "q25_ms": 16.658,
+    "q75_ms": 28.333,
+    "within_15ms": 10,
+    "within_2ms": 1,
+    "within_3ms": 1
+  },
+  "fingerprint": {
+    "marks": 3986,
+    "no_history": 625,
+    "one_interval": 50,
+    "other": 0,
+    "pair_lag_span_ms_max": 3.1,
+    "pairs": 4,
+    "remote_files": 4,
+    "rows": 675,
+    "side_a": 27,
+    "side_b": 23
+  },
+  "inside": 33,
+  "interval": {
+    "median_ms": 2.025,
+    "n": 42,
+    "q25_ms": 1.05,
+    "q75_ms": 2.842,
+    "within_15ms": 42,
+    "within_2ms": 21,
+    "within_3ms": 33
+  },
+  "interval_abstain": {
+    "clipped": 6,
+    "ok": 42,
+    "split": 2
+  },
+  "largest_share": 0.282,
+  "later": {
+    "baseline": {
+      "median_ms": 2.742,
+      "n": 19,
+      "q25_ms": 0.483,
+      "q75_ms": 3.983,
+      "within_15ms": 18,
+      "within_2ms": 7,
+      "within_3ms": 12
+    },
+    "corrected": {
+      "median_ms": 2.092,
+      "n": 19,
+      "q25_ms": 1.15,
+      "q75_ms": 3.45,
+      "within_15ms": 18,
+      "within_2ms": 9,
+      "within_3ms": 14
+    },
+    "n": 19,
+    "sharper": null
+  },
+  "local_control": {
+    "median_ms": 0.033,
+    "n": 42,
+    "q25_ms": 0.017,
+    "q75_ms": 0.067,
+    "within_15ms": 42,
+    "within_2ms": 41,
+    "within_3ms": 41
+  },
+  "logic_failed": false,
+  "loo_flipped": false,
+  "loo_median_ms": [
+    2.392,
+    2.392
+  ],
+  "manifest_sha256": [
+    "23aad94ffb6738d01cdab3247e43b517b2ad72b7e485e2bd09ee54b0317697d0",
+    "a00e339746f6c809cc2dd18e846afaffddf0e2b8a435b919d1bb8708af6a85ac"
+  ],
+  "narrow": {
+    "+1000": {
+      "median_ms": 55.029,
+      "n": 38,
+      "q25_ms": 35.867,
+      "q75_ms": 85.26,
+      "within_15ms": 6,
+      "within_2ms": 1,
+      "within_3ms": 1
+    },
+    "+250": {
+      "median_ms": 16.617,
+      "n": 45,
+      "q25_ms": 6.033,
+      "q75_ms": 45.35,
+      "within_15ms": 20,
+      "within_2ms": 2,
+      "within_3ms": 2
+    },
+    "-1000": {
+      "median_ms": 68.012,
+      "n": 34,
+      "q25_ms": 35.867,
+      "q75_ms": 85.192,
+      "within_15ms": 2,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "-250": {
+      "median_ms": 49.875,
+      "n": 44,
+      "q25_ms": 25.683,
+      "q75_ms": 83.21,
+      "within_15ms": 5,
+      "within_2ms": 0,
+      "within_3ms": 1
+    }
+  },
+  "neighborhood": {
+    "median_ms": 2.408,
+    "n": 39,
+    "q25_ms": 1.242,
+    "q75_ms": 4.5,
+    "within_15ms": 33,
+    "within_2ms": 14,
+    "within_3ms": 25
+  },
+  "plan_pre_portability_sha256": "36687fe879043e591f16e0de5c387dc2969dbe2826fb2c47e38ea4f890913784",
+  "plan_role": "portability_edit",
+  "plan_sha256": "9eb5d37c106d5b2e01ac1326eefd7ab0da237dc16af069bcc072df6184e1ba44",
+  "point": {
+    "+1000": {
+      "median_ms": 999.217,
+      "n": 39,
+      "q25_ms": 996.95,
+      "q75_ms": 1001.825,
+      "within_15ms": 0,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "+15": {
+      "median_ms": 15.033,
+      "n": 39,
+      "q25_ms": 12.633,
+      "q75_ms": 17.967,
+      "within_15ms": 19,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "+250": {
+      "median_ms": 249.217,
+      "n": 39,
+      "q25_ms": 246.95,
+      "q75_ms": 251.825,
+      "within_15ms": 2,
+      "within_2ms": 1,
+      "within_3ms": 1
+    },
+    "+30": {
+      "median_ms": 30.033,
+      "n": 39,
+      "q25_ms": 27.633,
+      "q75_ms": 32.967,
+      "within_15ms": 0,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "-1000": {
+      "median_ms": 1000.783,
+      "n": 39,
+      "q25_ms": 998.175,
+      "q75_ms": 1003.05,
+      "within_15ms": 0,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "-15": {
+      "median_ms": 16.242,
+      "n": 39,
+      "q25_ms": 13.625,
+      "q75_ms": 18.983,
+      "within_15ms": 14,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "-250": {
+      "median_ms": 250.783,
+      "n": 39,
+      "q25_ms": 248.175,
+      "q75_ms": 253.05,
+      "within_15ms": 0,
+      "within_2ms": 0,
+      "within_3ms": 0
+    },
+    "-30": {
+      "median_ms": 31.242,
+      "n": 39,
+      "q25_ms": 28.625,
+      "q75_ms": 33.983,
+      "within_15ms": 0,
+      "within_2ms": 0,
+      "within_3ms": 0
+    }
+  },
+  "ratio": {
+    "above_2": 47,
+    "abstain": {
+      "clipped_control": 1
+    },
+    "finite_median": 519.312,
+    "median": 519.312,
+    "n": 49,
+    "unbounded": 0
+  },
+  "rss_mb": 45.2,
+  "side_sensitive": false,
+  "sides": {
+    "a": {
+      "inside": 20,
+      "median_ms": 2.371,
+      "n": 22,
+      "q25_ms": 1.242,
+      "q75_ms": 3.933,
+      "within_15ms": 20,
+      "within_2ms": 9,
+      "within_3ms": 15
+    },
+    "b": {
+      "inside": 13,
+      "median_ms": 2.842,
+      "n": 17,
+      "q25_ms": 1.825,
+      "q75_ms": 5.55,
+      "within_15ms": 13,
+      "within_2ms": 5,
+      "within_3ms": 10
+    }
+  },
+  "slot": {
+    "baseline": {
+      "median_ms": 2.367,
+      "n": 19,
+      "q25_ms": 1.242,
+      "q75_ms": 5.6,
+      "within_15ms": 15,
+      "within_2ms": 7,
+      "within_3ms": 13
+    },
+    "constant": {
+      "median_ms": 2.208,
+      "n": 19,
+      "q25_ms": 1.15,
+      "q75_ms": 5.6,
+      "within_15ms": 15,
+      "within_2ms": 9,
+      "within_3ms": 12
+    },
+    "n": 19
+  },
+  "synthetic": {
+    "center_exact": 200,
+    "draws": 200,
+    "finder_failed": false,
+    "null_failed": false,
+    "null_median_ms": 16.75,
+    "null_within_3ms": 25,
+    "off_exact": 200
+  },
+  "uniform_beaten": true,
+  "uniform_median_ms": 16.012,
+  "verdict": "coarse_not_fine"
+}

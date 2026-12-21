@@ -1,0 +1,143 @@
+{
+  "grouped": {
+    "2": {
+      "projected": 48,
+      "late": 0,
+      "single": 37,
+      "any_plus250": 11,
+      "cases": 2,
+      "min_margin_ms": 117.61667,
+      "plus250_later_same_call": 1,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 1,
+        "1": 0
+      }
+    },
+    "15": {
+      "projected": 50,
+      "late": 0,
+      "single": 45,
+      "any_plus250": 28,
+      "cases": 2,
+      "min_margin_ms": 78.61667,
+      "plus250_later_same_call": 2,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 2,
+        "1": 0
+      }
+    },
+    "30": {
+      "projected": 50,
+      "late": 0,
+      "single": 45,
+      "any_plus250": 30,
+      "cases": 2,
+      "min_margin_ms": 33.61667,
+      "plus250_later_same_call": 2,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 2,
+        "1": 0
+      }
+    }
+  },
+  "adjacent": {
+    "2": {
+      "projected": 48,
+      "late": 0,
+      "single": 41,
+      "any_plus250": 11,
+      "cases": 2,
+      "min_margin_ms": 117.61667,
+      "plus250_later_same_call": 1,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 1,
+        "1": 0
+      }
+    },
+    "15": {
+      "projected": 50,
+      "late": 0,
+      "single": 45,
+      "any_plus250": 28,
+      "cases": 2,
+      "min_margin_ms": 78.61667,
+      "plus250_later_same_call": 2,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 2,
+        "1": 0
+      }
+    },
+    "30": {
+      "projected": 50,
+      "late": 0,
+      "single": 45,
+      "any_plus250": 30,
+      "cases": 2,
+      "min_margin_ms": 33.61667,
+      "plus250_later_same_call": 2,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 2,
+        "1": 0
+      }
+    }
+  },
+  "strict": {
+    "2": {
+      "projected": 48,
+      "late": 0,
+      "single": 41,
+      "any_plus250": 11,
+      "cases": 2,
+      "min_margin_ms": 117.61667,
+      "plus250_later_same_call": 1,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 1,
+        "1": 0
+      }
+    },
+    "15": {
+      "projected": 50,
+      "late": 0,
+      "single": 45,
+      "any_plus250": 28,
+      "cases": 2,
+      "min_margin_ms": 78.61667,
+      "plus250_later_same_call": 2,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 2,
+        "1": 0
+      }
+    },
+    "30": {
+      "projected": 50,
+      "late": 0,
+      "single": 45,
+      "any_plus250": 30,
+      "cases": 2,
+      "min_margin_ms": 33.61667,
+      "plus250_later_same_call": 2,
+      "both_single_at_shift": {
+        "-1": 0,
+        "0": 2,
+        "0.25": 2,
+        "1": 0
+      }
+    }
+  }
+}

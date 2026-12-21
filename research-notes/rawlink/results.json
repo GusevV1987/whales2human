@@ -1,0 +1,232 @@
+{
+  "abstain": {
+    "clip": 1,
+    "coverage": 0,
+    "read": 0,
+    "zero": 0
+  },
+  "cross": {
+    "median": 0.909091,
+    "n": 43,
+    "n_gt2": 8
+  },
+  "forecast": "rise_not_specific",
+  "forecast_met": false,
+  "identity": {
+    "marks": {
+      "-100": {
+        "empty": 48,
+        "multi": 0,
+        "one": 2
+      },
+      "-1000": {
+        "empty": 50,
+        "multi": 0,
+        "one": 0
+      },
+      "-150": {
+        "empty": 50,
+        "multi": 0,
+        "one": 0
+      },
+      "-200": {
+        "empty": 49,
+        "multi": 0,
+        "one": 1
+      },
+      "-250": {
+        "empty": 47,
+        "multi": 0,
+        "one": 3
+      },
+      "0": {
+        "empty": 5,
+        "multi": 0,
+        "one": 45
+      },
+      "100": {
+        "empty": 42,
+        "multi": 0,
+        "one": 8
+      },
+      "1000": {
+        "empty": 41,
+        "multi": 1,
+        "one": 8
+      },
+      "150": {
+        "empty": 43,
+        "multi": 0,
+        "one": 7
+      },
+      "200": {
+        "empty": 47,
+        "multi": 0,
+        "one": 3
+      },
+      "250": {
+        "empty": 22,
+        "multi": 0,
+        "one": 28
+      }
+    },
+    "ok": true,
+    "starts_0": {
+      "empty": 6,
+      "multi": 0,
+      "one": 44
+    }
+  },
+  "interpreted": false,
+  "local_trigger": {
+    "median": 0.981939,
+    "n": 44,
+    "n_gt2": 2
+  },
+  "loo": {
+    "max_share": 0.285714,
+    "min_frac": 0.945946,
+    "min_median": 342.770833,
+    "min_n": 35,
+    "n_remote_files": 4,
+    "ok": true,
+    "share_ok": true
+  },
+  "primary": {
+    "median": 519.3125,
+    "n": 49,
+    "n_gt2": 47
+  },
+  "projections": 50,
+  "rss_mib": 43.8,
+  "shift_meets": {
+    "minus_0_25s": true,
+    "minus_1s": true,
+    "plus_0_25s": false,
+    "plus_1s": true
+  },
+  "shifts": {
+    "minus_0_25s": {
+      "median": 422.75,
+      "n": 49,
+      "n_gt2": 47
+    },
+    "minus_1s": {
+      "median": 495.211268,
+      "n": 49,
+      "n_gt2": 49
+    },
+    "plus_0_25s": {
+      "median": 1.468023,
+      "n": 48,
+      "n_gt2": 22
+    },
+    "plus_1s": {
+      "median": 185.525714,
+      "n": 47,
+      "n_gt2": 40
+    }
+  },
+  "side_fail": false,
+  "sides": {
+    "a": {
+      "median": 638.751634,
+      "n": 26,
+      "n_gt2": 24
+    },
+    "b": {
+      "median": 389.493671,
+      "n": 23,
+      "n_gt2": 23
+    }
+  },
+  "synthetic": {
+    "median_n": 3843,
+    "min_n": 3279,
+    "ok": true,
+    "rows": [
+      {
+        "kind": "null",
+        "length": 3843,
+        "median": 0.99768,
+        "n": 200,
+        "n_gt2": 0
+      },
+      {
+        "kind": "pos",
+        "length": 3843,
+        "median": 5.354462,
+        "n": 200,
+        "n_gt2": 200
+      },
+      {
+        "kind": "edge",
+        "length": 3843,
+        "median": 5.332652,
+        "n": 200,
+        "n_gt2": 200
+      },
+      {
+        "kind": "both",
+        "length": 3843,
+        "median": 1.01969,
+        "n": 200,
+        "n_gt2": 0
+      },
+      {
+        "kind": "disp",
+        "length": 3843,
+        "median": 0.191248,
+        "n": 200,
+        "n_gt2": 0
+      },
+      {
+        "kind": "null",
+        "length": 3279,
+        "median": 0.984762,
+        "n": 200,
+        "n_gt2": 0
+      },
+      {
+        "kind": "pos",
+        "length": 3279,
+        "median": 5.342516,
+        "n": 200,
+        "n_gt2": 200
+      },
+      {
+        "kind": "edge",
+        "length": 3279,
+        "median": 5.371831,
+        "n": 200,
+        "n_gt2": 200
+      },
+      {
+        "kind": "both",
+        "length": 3279,
+        "median": 0.995327,
+        "n": 200,
+        "n_gt2": 0
+      },
+      {
+        "kind": "disp",
+        "length": 3279,
+        "median": 0.184024,
+        "n": 200,
+        "n_gt2": 0
+      }
+    ]
+  },
+  "verdict": "detector_failed",
+  "versions": {
+    "numpy": "2.4.6",
+    "python": "3.12.3",
+    "soundfile": "0.13.1",
+    "xlrd": "2.0.2"
+  },
+  "width_ms": {
+    "max": 64.483333,
+    "median": 64.05,
+    "min": 54.65
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "base": {
+    "diff": 10,
+    "issued": 256,
+    "recency": 47,
+    "resemblance": 37,
+    "scored": 77,
+    "unresolved": 179,
+    "disagree_unresolved": 70,
+    "old_diff_min": -60,
+    "old_diff_max": 80
+  },
+  "certificate": {
+    "additions": 15,
+    "recordings": 4,
+    "opening": 0.2,
+    "time_collisions": 0,
+    "orders_preserved": true,
+    "strict_preserve": true,
+    "original_forecasts": {
+      "issued": 256,
+      "scored": 101,
+      "recency": 55,
+      "resemblance": 56,
+      "diff": -1
+    },
+    "completed_table": {
+      "issued": 293,
+      "scored": 104,
+      "recency": 58,
+      "resemblance": 59,
+      "diff": -1
+    }
+  },
+  "one_addition": {
+    "outcome_only_max_disagree_cover": 7,
+    "outcome_only_needed_to_erase_lead": 10,
+    "outcome_only_best_diff": 6,
+    "full_rescan_grid_tried": 12722,
+    "full_rescan_grid_preserved_orders": 10918,
+    "full_rescan_best_diff": 5,
+    "full_rescan_tie_or_reverse": false,
+    "continuous_impossibility_proved": false
+  },
+  "later_baseline": {
+    "issued": 27,
+    "scored": 4,
+    "recency": 2,
+    "resemblance": 2
+  },
+  "dialogue_development_baseline": {
+    "issued": 290,
+    "scored": 96,
+    "recency": 57,
+    "resemblance": 43
+  }
+}

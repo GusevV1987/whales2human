@@ -1,6 +1,6 @@
 # Refresh the local evidence index
 
-[Open the offline page](../evidence-map.html). [Read its coverage table](../coverage.csv). The twelve contributions and the timing comment on [PR 64](https://github.com/DenisSergeevitch/whales2human/pull/64#issuecomment-7891342526) are public. Each refresh captures the queue at the displayed UTC time. Open a proposal link for its latest status.
+[Open the offline page](../evidence-map.html). [Read its coverage table](../coverage.csv). The thirteen contributions and the timing comment on [PR 64](https://github.com/DenisSergeevitch/whales2human/pull/64#issuecomment-7891342526) are public. Each refresh captures the queue at the displayed UTC time. Open a proposal link for its latest status.
 
 ## What it measures
 
@@ -8,7 +8,7 @@ A submission appears once by GitHub PR number, including drafts and closed entri
 
 A source used by 100 submissions could still supply a single recording. Different deposits can also refer to the same recording. The family labels are a way to find possible overlap. They cannot establish a new encounter, independent caller assignment, validity or agreement between researchers.
 
-The source and state counts update when rebuilt. The twelve contributions, examples, group definitions and local research summaries are curated and must be reconsidered when the underlying analysis changes. The detailed notes explain the assumptions. The graph of the first calls is a timing illustration. No recorded media, frames, source text, credentials or private messages are embedded in the page. It contains an Inter font subset and the [SIL Open Font License](ui/font-license.txt).
+The source and state counts update when rebuilt. The thirteen contributions, examples, group definitions and local research summaries are curated and must be reconsidered when the underlying analysis changes. The detailed notes explain the assumptions. The graph of the first calls is a timing illustration. No recorded media, frames, source text, credentials or private messages are embedded in the page. It contains an Inter font subset and the [SIL Open Font License](ui/font-license.txt).
 
 ## Manual commands
 
@@ -57,3 +57,27 @@ Watkins, while S344J and S344L concern the Gulf trio. These are
 archive links, not individual recording matches. Narrative context,
 unusual credit formats and new IDs can still yield false positives
 or misses.
+
+## Which submissions need another read?
+
+Keep the earlier CSV and build the next one in a separate
+output directory. The comparison takes two files in time order.
+Run the first command without arguments to check the parser and
+fixed-commit guards.
+
+```sh
+python3 -I research-notes/map/changes.py
+python3 -I research-notes/map/changes.py research-notes/coverage.csv "$OUT/coverage.csv" > "$OUT/changes.json"
+```
+
+Open `events` for each new number, changed head, status change,
+or difference in the mapped sources. A single submission may
+count in several columns. The script rejects missing older PRs,
+noncanonical links, duplicate numbers and differing nonempty
+ledger hashes at the same commit. It records a newly inaccessible
+ledger as a gap. For instance, closed PR 484 did not supply a
+repository at the 21 December snapshot. An unseen key only means
+the previous index lacked that spelling. Read the source credit
+and check dates, encounters and file identities before calling a
+sample independent. Comment-only edits and changes to title or
+body without a new head or status can escape this comparison.
