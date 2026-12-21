@@ -1,10 +1,33 @@
 number,status,url,head,families,own_use_rows,source_ids,source_ledger_sha256
-514,draft,https://github.com/DenisSergeevitch/whales2human/pull/514,0355e3e236dc66356e6bdf697809dd8cf1a5fc51,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
-513,draft,https://github.com/DenisSergeevitch/whales2human/pull/513,a11a8a3b91d185e63a3b29acdfa5d88e18b0b4c8,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
-512,draft,https://github.com/DenisSergeevitch/whales2human/pull/512,47046498f87b4e18c2333b0e7dfea2588681f59d,S01 S19A,1,S01 S19A,a8838fba5ca669e1e63b764049b1942decf1ebfa12b35e337509a2b97acd11a7
+537,draft,https://github.com/DenisSergeevitch/whales2human/pull/537,df365a825f0ec0386372ea89b908ab7454fb9ed0,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
+536,draft,https://github.com/DenisSergeevitch/whales2human/pull/536,64139c732f8db6ad9d92400e22fc20620921ec91,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
+535,draft,https://github.com/DenisSergeevitch/whales2human/pull/535,6db6d9acd029b786eebc5b77b43a2f2e90555d96,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
+534,ready,https://github.com/DenisSergeevitch/whales2human/pull/534,e8c8cd0419507535033f8aa738087bfe0439025c,S01 S19A S04,1,S01 S04 S19A S81A,faad1d034f429241a4bcde564d1d1136ac6bbb5e9415693efa4049c827d40fdf
+533,draft,https://github.com/DenisSergeevitch/whales2human/pull/533,131735ddf60d7a7ffcb0e319ad9a6dac7652bcdb,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
+532,ready,https://github.com/DenisSergeevitch/whales2human/pull/532,d3d1013cbc32eddd1ff564f362fc264a5577f0f1,S01 S19A,1,S01 S19A,681ef533ed355cf8ddcd24487f65ca31fd5912b5e0fb147e21ba1e272fbabfa7
+531,ready,https://github.com/DenisSergeevitch/whales2human/pull/531,e0fa1da3980a6a5970d84a6f647db92c41bd237b,S06,1,S06 S429C,803f89ef4aa28a1e36edd65a36ddad8a889169f799148363db005ee2fd9a1fc2
+530,ready,https://github.com/DenisSergeevitch/whales2human/pull/530,6a002b31e5e1e97358471de7570eb24c8af7ac2e,S04,1,S04,8b416dcb1059811ea747346a484cfe09e1d7c42a7d07883e221a5e69ebbe57fd
+529,ready,https://github.com/DenisSergeevitch/whales2human/pull/529,eccd377d5fa2ccea716e3b7306f8fc818d7e9c3a,S06 feeding norway19,1,S06 S101B S148M S160W S529C,438b27426cfaa190bb8f0a2683ff9c02f2daf0786f085e60c62ea6186b9a418a
+528,ready,https://github.com/DenisSergeevitch/whales2human/pull/528,3f47eba86293df2a70670606075b528414ec390f,feeding,1,S101B S148M,6e2b751b74af038f07765be8f174c0f5d2f1d61b9fcb2a3c193f5d260176bc14
+527,ready,https://github.com/DenisSergeevitch/whales2human/pull/527,3c2619747e6298f5913d555ddc0f106208728dc9,S06 feeding,1,S06 S101B S527C,5f9b7fdc3a672dc8593092cb5590454a1e2e3682b48ca01ed0613f55580d806a
+526,ready,https://github.com/DenisSergeevitch/whales2human/pull/526,6827101e1b4e755a0b5efe0dd4c57b74a4c829f3,S01 S06,1,S01 S06,0f5c51745b9142f3ed2fff27750c32d0f4fe84e595e720c1d6791788c126705c
+525,ready,https://github.com/DenisSergeevitch/whales2human/pull/525,5abc36143cd2bd2a8a4683f35a780e3a6d6a1e66,S01 S06,1,S01 S06 SP1,24c212d644641e91563e2da8db1f20c2bccfa9b0be5ea74885fe1d3eb21dd093
+524,ready,https://github.com/DenisSergeevitch/whales2human/pull/524,9bcb36fc37d038bd0711f9e3b641b903947123f2,S01 S06,1,S01 S06,c74f13edd89cf2054d1e63d251fddb0a09f3bb9df92e505e50b61b66def311f7
+523,ready,https://github.com/DenisSergeevitch/whales2human/pull/523,5b09b30141a8f17da5a3ca373f8cbc706a75cd34,feeding,1,S101B S101T S148M S95T,5461e066892d98ce67166363bb866770aa6f5ac70bab283d35d38993d64a9fbd
+522,ready,https://github.com/DenisSergeevitch/whales2human/pull/522,edfd3937dace6511dd3baa33ddd62e2092dcb920,norway19,1,S160W,056f7237835937661a2855825fbfa25489a5ea49084f91f769733857359da034
+521,ready,https://github.com/DenisSergeevitch/whales2human/pull/521,cbdea56535e8e0430919a487ab0131d9d6d5299a,feeding norway19,1,S101T S12 S148M S160W S95T,a20095fe77d3a58d48ef15c629585e059336ea0d7d38e9e4253f51030443a4b4
+520,ready,https://github.com/DenisSergeevitch/whales2human/pull/520,fc55eeff9120dfde35728781244a41fe39b5d9c6,norway19,1,S160W,804d6e73e42a187a07cc75c2dc5fefa7eea1394038158676f32b4f8d81294d49
+519,ready,https://github.com/DenisSergeevitch/whales2human/pull/519,1ced7b209769ef8d542d3df9b9906a00a07365c9,S01 S19A,1,S01 S19A,d2b114d3d1a8c33b7e770bfa0f0ea06a2321b6a5a63b352f83bbc5311b001ef2
+518,ready,https://github.com/DenisSergeevitch/whales2human/pull/518,34c911ee3d184bb6093bb70c03bc9919a58d5a8a,norway19,1,S160W S164F,7ca3a566f7de6c771cc2f5dc07d72ad8e77e20a84b8c240147ab608e799b36c4
+517,ready,https://github.com/DenisSergeevitch/whales2human/pull/517,995ecc49893d19631f1b187bb76ca088b57c75bb,S04,1,S04,a0e64a8e7ea10f8a1267fc711a605758c64cff342027ac7895b358be1ab142a0
+516,ready,https://github.com/DenisSergeevitch/whales2human/pull/516,604cad354d2d1a4a8485c8b801e095784512972e,S01 S19A S04,1,S01 S04 S19A,e34aeecfa0ebc6d606be38ed08b82799f80106d36a37ebfcd05020657849f13b
+515,ready,https://github.com/DenisSergeevitch/whales2human/pull/515,32b500ff2d3dabc221ced325e4a88518f997fb42,norway19,1,S160W S164F,ba45bd24377973305ac88040c739ce219e6970d568533833230261733a5386ba
+514,ready,https://github.com/DenisSergeevitch/whales2human/pull/514,1bb19df69063b2c51a9445f1f19a60d623b0b801,S01 S06 S19A,1,S01 S06 S19A,c1a8e34e20a3bff5d7aef3d31b90e54e278276e9ea366acb8aba6c7db2b9c787
+513,ready,https://github.com/DenisSergeevitch/whales2human/pull/513,384559913d63eaf97315c53895e93780f2dd9e54,S01,1,S01,d17342373019f46d48cf266c80cd90c5781be1c72fc363492170ad8c41246556
+512,ready,https://github.com/DenisSergeevitch/whales2human/pull/512,47046498f87b4e18c2333b0e7dfea2588681f59d,S01 S19A,1,S01 S19A,a8838fba5ca669e1e63b764049b1942decf1ebfa12b35e337509a2b97acd11a7
 511,ready,https://github.com/DenisSergeevitch/whales2human/pull/511,56ffafe7c3d5cca309d61c495632c57bde7564eb,S01 S04 S05 S02,1,S01 S02 S04 S05,a7bc482ef86b971384485ec2778522a63b909b6ee3139016f5f18f58195618a1
 510,ready,https://github.com/DenisSergeevitch/whales2human/pull/510,d2b52a445e7ad7af6f1b627d191fb20eb12c8e1e,S01 S19A,1,S01 S19A,8d4418f4b88988ed396b0b31cd97f3bc2562f8702945700b87dc8a8093859a74
-509,draft,https://github.com/DenisSergeevitch/whales2human/pull/509,dc923827a4602f57237f6725e692b8494068b3d8,other,0,,205021d354bf32fa4b0c78672ac07c9cd4af599bc765ce4e0496edb9786e920b
+509,ready,https://github.com/DenisSergeevitch/whales2human/pull/509,ec87e784771ac92645f314f6af04aee2b113fd36,S06,1,S06 S196T S429C S509C,18764c25c8dfd16aff94f5db0c27f95851e5567b3294d40e48d1848a6826199f
 508,ready,https://github.com/DenisSergeevitch/whales2human/pull/508,c74c9f7598c9f6b929e34c9e069932c7e182860b,norway19,1,S160W S164F,e4e3c523aa43bc68dec0e74137531d2956f35ff324cb8ebd665859540fdbe0f1
 507,ready,https://github.com/DenisSergeevitch/whales2human/pull/507,0e75894f82f528479c1e0de44debe76a4976c2e0,other,1,S164F S429C,5b6e821efe62ff291bef0bf1c18ea1e096304461d11f7767c243831769475fc6
 506,ready,https://github.com/DenisSergeevitch/whales2human/pull/506,b1c4897494dc9152d5b875f24ce1b47fc7888334,S01 S19A S07,1,S01 S07 S196T S19A S506E S506M S81A,c390f965060f1b826ecb181834ddd25a25f5958d7a7fdabc1cafa223e28e07e5
@@ -16,7 +39,7 @@ number,status,url,head,families,own_use_rows,source_ids,source_ledger_sha256
 500,ready,https://github.com/DenisSergeevitch/whales2human/pull/500,7223b9069f37a69c656d20bdb1393eb3a5f3317d,S01 S04,1,S01 S04,ffa14084dff984a47cb48df11bf001d45a1380b6f487c3106362c9c656a0d7ce
 499,ready,https://github.com/DenisSergeevitch/whales2human/pull/499,2e985046da37030a50aaeb9329117b09a5a784d9,S01 S19A S04,1,S01 S04 S19A,8c23f0c959f40dfff9a83fb6a9f5caee61be1dc620eafcfcad13ac4cc98ec64c
 498,ready,https://github.com/DenisSergeevitch/whales2human/pull/498,70373e60d679b44b3e7af86381b1b15c68163e66,S01 S06 S19A feeding norway19,1,S01 S06 S101C S101T S12 S148M S160W S19A S299R S95T,4273e9a6289c57fa3479e355818d9ed14a45439f165d165eecacc58377a6f26a
-497,ready,https://github.com/DenisSergeevitch/whales2human/pull/497,f2dc64f084ca2cd4b0b0a3634ae65d31fa14a169,S01 S06 S19A S04 S08,1,S-LR S01 S04 S06 S08 S19A,9403167e9ad58d9af7e67078418a462bce685b5c1a787f9c7db8abdd289685b9
+497,ready,https://github.com/DenisSergeevitch/whales2human/pull/497,2c952ac4199fb21373bd65ec67a0afbce7a99161,S01 S06 S19A S04 S08,1,S-LR S01 S04 S06 S08 S19A,6895873abfe0c975f835763a92e925512439d5d5422bcb5ae81ea9651468970c
 496,ready,https://github.com/DenisSergeevitch/whales2human/pull/496,301583bd9141ce2130fd991de3feacb45c39c387,S06 S19A,1,S06 S196T S19A S496R,0f84c59e241f3e400ba67f3cdee81db0578d887c0f264fe396c4223e8c77e80b
 495,ready,https://github.com/DenisSergeevitch/whales2human/pull/495,ead24622920cc25494a68b5f42d601a389f67018,feeding norway19,1,S101T S148M S160W S164F S95T,ecdbd0db851f2f3acd0a9aa7de88be78f5e8f12927720731d9376c09f3c19e47
 494,ready,https://github.com/DenisSergeevitch/whales2human/pull/494,fadb52ca8bbe6a9057f0d95c02f2466781036d45,S01 S19A,1,S01 S19A,9a41724fa545da2f6da5bd5d823c73f735592cf0b4c91b3cecd549f8730e5171
@@ -475,7 +498,7 @@ number,status,url,head,families,own_use_rows,source_ids,source_ledger_sha256
 39,merged,https://github.com/DenisSergeevitch/whales2human/pull/39,fcf109330baf250d22d8b1b509135c7480804270,S01 S06 S19A,1,S01 S06 S19A,5b846dcea24876fe180ac85e141172f25fcfc04ef845ffab0f38bd2e3e08ed8b
 38,merged,https://github.com/DenisSergeevitch/whales2human/pull/38,e884a7131c520b1f227b1e747c0c3ed5e3a50ec1,S01 S06 S04 S05,1,S01 S04 S05 S06,1ce2a5681e134d7864cb246b4a0ccfe479cf4b706733bf4c498b79e87aafb2f2
 37,merged,https://github.com/DenisSergeevitch/whales2human/pull/37,3435b031efc8ee29ef9402f26297ae70575c7617,S01 S06 S19A,1,S01 S06 S19A,7d0b013846ebc9561137f68e8625880750a587417d72d4af4e84fc20ccfeccd2
-36,ready,https://github.com/DenisSergeevitch/whales2human/pull/36,7a59bb3aee3bcc583efc805269ba9056b2bc1b71,S01,1,S01,b7b510367c564cb42597dca6737ec82d2e0d7402947b94dc758f6dc98dfd0705
+36,ready,https://github.com/DenisSergeevitch/whales2human/pull/36,299177c27903e6787000fc68e95611f5c2e555d1,S01,1,S01,f91ce9e8d62d52fe1f93bf5db3ea72254a2eb301bba1a95c62334092079a0b3d
 35,ready,https://github.com/DenisSergeevitch/whales2human/pull/35,2325263743eb51fd24b048d83635bf0e6cd619ad,S01,1,S01,58ebd410034bebbccca3970bbddd097053760fec8998364c84165f058f01c55d
 34,ready,https://github.com/DenisSergeevitch/whales2human/pull/34,1911c0ff96dac57f0f1c7729fac6e6b75b39d613,S01 S05,2,S01 S05,bcdc05210c83d55b7eea23febcc29ff1c0e367b877615b1e8c9587085e501677
 33,ready,https://github.com/DenisSergeevitch/whales2human/pull/33,bb6744ac515f053f67f3fad9c7abc9cfed507bf3,S01 S19A S04,1,S01 S04 S19A,61b44337aad786ccc86c9dcfc98b1ef5da2206c46b77f9d456369b4023f683b8

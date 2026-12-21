@@ -72,7 +72,7 @@ No animal movement was scored in that calculation.
 | Does an unfinished rhythm matter? | [The missing beat](ghost/results.md) · [Alternation](alternation/results.md) · [A separate Martinique table](martinique/results.md) |
 | Could a recorder generate this? | [Warm-up and timing in Hawaii](hawaii/results.md) · [Known playback references](array/results.md) · [Guadeloupe](guadeloupe.md) · [Interactive synthetic echoes](echo-model.html) · [Bahamas display check](bahamas.md) |
 | Can another instrument verify the train? | [Pacific overlap and timing](overlap/results.md) |
-| Can a recent ending improve on prior clicks? | [Dominica pause comparison](onset/results.md) |
+| Can a recent ending improve on prior clicks? | [Dominica pause comparison](onset/results.md) · [Transfer without refitting](may/results.md) |
 | Does it repeat on other recordings? | [91 further files](repeat/results.md) · [Nearby control files](background/results.md) · [PASCAL](pascal/record.md) · [Midpoint test](series/results.md) · [Pulse level](beam/results.md) |
 | Do the paths stay separate? | [Spectral tails](tails/results.md) · [Interval bounds](reflection/results.md) · [Reflection alternatives](relief/results.md) · [Arrival order](cross/results.md) · [Shared receiver motion](rotation/results.md) |
 | Do breaks reveal more than point estimates? | [Four tests on 334 recordings](angles/results.md) · [Planted response recovery](intervention/results.md) · [Disjoint coverage](intervention/disjoint-plan.md) |
