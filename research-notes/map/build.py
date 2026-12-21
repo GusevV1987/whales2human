@@ -164,6 +164,7 @@ official = {
     "437": "Birth · hidden endings and selection",
     "447": "Guadeloupe · file boundaries",
     "455": "Stationary sources and receiver motion",
+    "499": "Nonlinear third-click limits",
 }
 state_names = {
     "ready": "Open",

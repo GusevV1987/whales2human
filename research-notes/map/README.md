@@ -1,6 +1,6 @@
 # Refresh the local evidence index
 
-[Open the offline page](../evidence-map.html). [Read its coverage table](../coverage.csv). The eleven contributions and the timing comment on [PR 64](https://github.com/DenisSergeevitch/whales2human/pull/64#issuecomment-7891342526) are public. Each refresh captures the queue at the displayed UTC time. Open a proposal link for its latest status.
+[Open the offline page](../evidence-map.html). [Read its coverage table](../coverage.csv). The twelve contributions and the timing comment on [PR 64](https://github.com/DenisSergeevitch/whales2human/pull/64#issuecomment-7891342526) are public. Each refresh captures the queue at the displayed UTC time. Open a proposal link for its latest status.
 
 ## What it measures
 
@@ -8,7 +8,7 @@ A submission appears once by GitHub PR number, including drafts and closed entri
 
 A source used by 100 submissions could still supply a single recording. Different deposits can also refer to the same recording. The family labels are a way to find possible overlap. They cannot establish a new encounter, independent caller assignment, validity or agreement between researchers.
 
-The source and state counts update when rebuilt. The eleven contributions, examples, group definitions and local research summaries are curated and must be reconsidered when the underlying analysis changes. The detailed notes explain the assumptions. The graph of the first calls is a timing illustration. No recorded media, frames, source text, credentials or private messages are embedded in the page. It contains an Inter font subset and the [SIL Open Font License](ui/font-license.txt).
+The source and state counts update when rebuilt. The twelve contributions, examples, group definitions and local research summaries are curated and must be reconsidered when the underlying analysis changes. The detailed notes explain the assumptions. The graph of the first calls is a timing illustration. No recorded media, frames, source text, credentials or private messages are embedded in the page. It contains an Inter font subset and the [SIL Open Font License](ui/font-license.txt).
 
 ## Manual commands
 

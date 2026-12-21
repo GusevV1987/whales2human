@@ -6,6 +6,7 @@ persuasive patterns can arise from numbering, selection and the
 receiver itself. The studies below give ways to test those
 explanations before attributing a pattern to two animals.
 
+[Next test and evidence gaps](next.md) ·
 [Explore the evidence map](evidence-map.html) ·
 [Choose a replay](REPLAY.md) ·
 [Source coverage by submission](coverage.csv) ·
@@ -55,6 +56,7 @@ maintainer decides on merges.
 | [437 · Birth selection](https://github.com/DenisSergeevitch/whales2human/pull/437) | Given the selection, two neighboring durations and the starts settled 397 cases. One additional count raised this to 699. |
 | [447 · Guadeloupe](https://github.com/DenisSergeevitch/whales2human/pull/447) | Moving 240 file cuts left no pair close enough in projected time to score a response. |
 | [455 · Receiver rotation](https://github.com/DenisSergeevitch/whales2human/pull/455) | Adding the preceding path did not rule out rotation when the original history and the second path through its next mark both fit. |
+| [499 · Nonlinear timing](https://github.com/DenisSergeevitch/whales2human/pull/499) | [Even the best monotone rule](shape/results.md) saves only 1.508 ms on the fixed seven-date table. The ceiling is higher on later dates. |
 
 We also contributed [a feasibility calculation to the filmed birth
 proposal](https://github.com/DenisSergeevitch/whales2human/pull/64#issuecomment-7891342526).
@@ -69,9 +71,11 @@ No animal movement was scored in that calculation.
 | Does a feeding signal help? | [One morning](norway.md) · [Recency](recency/results.md) · [Transfer to 2005](foraging/results.md) · [Two companions](chorus/results.md) · [Effort order](effort/results.md) · [Movement uncertainty](movement/calibration.md) |
 | Does an unfinished rhythm matter? | [The missing beat](ghost/results.md) · [Alternation](alternation/results.md) · [A separate Martinique table](martinique/results.md) |
 | Could a recorder generate this? | [Warm-up and timing in Hawaii](hawaii/results.md) · [Known playback references](array/results.md) · [Guadeloupe](guadeloupe.md) · [Interactive synthetic echoes](echo-model.html) · [Bahamas display check](bahamas.md) |
+| Can another instrument verify the train? | [Pacific overlap and timing](overlap/results.md) |
+| Can a recent ending improve on prior clicks? | [Dominica pause comparison](onset/results.md) |
 | Does it repeat on other recordings? | [91 further files](repeat/results.md) · [Nearby control files](background/results.md) · [PASCAL](pascal/record.md) · [Midpoint test](series/results.md) · [Pulse level](beam/results.md) |
 | Do the paths stay separate? | [Spectral tails](tails/results.md) · [Interval bounds](reflection/results.md) · [Reflection alternatives](relief/results.md) · [Arrival order](cross/results.md) · [Shared receiver motion](rotation/results.md) |
-| Do breaks reveal more than point estimates? | [Four tests on 334 recordings](angles/results.md) · [Known-response simulation plan](intervention/plan.md) · [Disjoint coverage](intervention/disjoint-plan.md) |
+| Do breaks reveal more than point estimates? | [Four tests on 334 recordings](angles/results.md) · [Planted response recovery](intervention/results.md) · [Disjoint coverage](intervention/disjoint-plan.md) |
 
 ## What would change the answer?
 
