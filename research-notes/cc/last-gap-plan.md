@@ -1,0 +1,7 @@
+# Does the source update help if the recipient simply repeats its last gap?
+
+20 December 2026. **Post-score challenge**, not part of the registered choice in [PR 279](https://github.com/DenisSergeevitch/whales2human/pull/279). On the 102 reserved California cases we have seen a gain of 1.47 ms over the three-gap median, with only two dates reaching 20 verified returns. The updated median lost to repeating B's last interval by 55.73 ms. We have seen the 18 pilot outcomes, overall errors and individual counterexamples, and the markers. No PASCAL transfer score has been examined.
+
+The forecast might be starting from the wrong baseline. Keep every case, all clocks and all exclusions fixed. Multiply B’s most recent gap by exactly the same scale as the recorded adjustment to B’s median. Compare with the same recent gap alone. Report savings in milliseconds with equal date weight, also excluding dates with fewer than twenty scored cases, each date separately, and after dropping one date at a time. Include the reverse sign, the paired second sensor, and the same 999 cyclic shifts with seed 23. No further weight search. Do not score on selected marker hits.
+
+If the adjustment raises error overall, on either well-supported date, or looks ordinary among the rotations, it has failed to resolve the competing explanation. A positive result cannot promote this post-score comparison. Report what happens under the same challenge on the separately planned [2016 exercise](../pascal/plan.md), and never combine it with the California verdict.

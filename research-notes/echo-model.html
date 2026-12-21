@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>One simulated source, two apparent rhythms · whales2human</title>
+<style>
+:root{color-scheme:light dark;--page:light-dark(#fff,#20201e);--ink:light-dark(#20201d,#eeece6);--soft:light-dark(#5d5c58,#bfbeb4);--line:light-dark(#deded8,#494946);--blue:light-dark(#1e5c91,#83c5ff);--tan:light-dark(#924412,#ffbc7e);--water:light-dark(#f0f6fa,#1a2d3c);--sand:light-dark(#f3e9df,#463628);--outline:light-dark(#00806c,#6fddc1);--shade:light-dark(#f7f7f5,#2b2b28)}
+*{box-sizing:border-box}body{background:var(--page);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;margin:0;padding:18px clamp(14px,3vw,35px);font-variant-numeric:tabular-nums}
+main{max-width:1020px;margin:auto}a{color:var(--blue);text-underline-offset:.18em}header{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:0 0 12px}header span,.over{font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:650;color:var(--soft);margin:0}
+h1{font-size:clamp(24px,3.15vw,35px);line-height:1.15;letter-spacing:-.04em;margin:22px 0 7px}p{margin:0 0 12px}.intro{max-width:805px;color:var(--soft);font-size:16px}.controls{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0}button{font:inherit;font-weight:550;color:inherit;background:var(--page);border:1px solid var(--line);border-radius:8px;min-height:44px;padding:9px 14px;cursor:pointer}button[aria-pressed=true]{background:var(--water);border-color:var(--blue);color:var(--blue)}button:hover{border-color:var(--blue)}:focus-visible{outline:3px solid var(--outline);outline-offset:3px}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:22px;align-items:start}figure{margin:0}svg{display:block;width:100%;height:auto;border-radius:10px;overflow:visible}svg text{font:600 19px Inter,system-ui,sans-serif;fill:var(--ink)}svg path{fill:none;stroke-width:2.6;stroke-linejoin:round;stroke-linecap:round}.direct{stroke:var(--blue)}.via{stroke:var(--tan)}.reflect{stroke-dasharray:6 6}.faint{stroke:var(--line)}.a{color:var(--blue)}.b{color:var(--tan)}.legend{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:10px;font-size:13px}.legend b::before{display:inline-block;vertical-align:middle;content:"";width:25px;border-top:3px solid currentColor;margin-right:7px}
+label{display:block;cursor:pointer}input{width:100%;min-height:32px;cursor:pointer;accent-color:var(--blue);margin:0}.range{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.range label{display:flex;justify-content:space-between;gap:10px;font-size:14px;font-weight:600}output{color:var(--blue)}aside{border-left:1px solid var(--line);padding:4px 0 0 20px}#score{font-weight:700;letter-spacing:-.045em;font-size:30px;color:var(--tan);margin:3px 0 6px;line-height:1.3}#reason{min-height:5em}h2{font-size:16px;margin:10px 0 6px}table{width:100%;border-collapse:collapse;font-size:14px}th{text-align:left;font-weight:550}td{text-align:right;white-space:nowrap}th,td{padding:8px 0;border-bottom:1px solid var(--line)}.small,small{font-size:13px;color:var(--soft);margin:8px 0 0}.note{margin-top:18px;padding:14px 17px;border-radius:9px;background:var(--shade)}.note p:last-child{margin:0}summary{font-weight:600;cursor:pointer;padding:12px 0}details{margin:9px 0 0;border-top:1px solid var(--line)}footer{margin-top:10px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}[hidden]{display:none!important}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr);gap:10px}aside{border:0;border-top:1px solid var(--line);padding:12px 0 0}#reason{min-height:0}.controls button{flex:1 1 118px;font-size:13px;padding:5px}header span{text-align:right}.intro{font-size:15px}svg text{font-size:22px}.legend{gap:8px 12px}.range{margin:10px 0}}
+</style>
+</head>
+<body><main>
+<header><strong>whales2human</strong><span>Controlled example · No field data</span></header>
+<h1>One sound source can look like two</h1>
+<p class="intro">In this simulation, one source emits ten pulses, 700 milliseconds apart. The receiver hears copies reflected by the water surface and the bottom. The timing test can mistake those copies for two separate pulse sequences.</p>
+<div class="controls" role="group" aria-label="Choose a simulation">
+<button data-mode="moving" aria-pressed="true">Moving source</button>
+<button data-mode="still" aria-pressed="false">Stationary source</button>
+<button data-mode="none" aria-pressed="false">No bottom reflection</button>
+</div>
+<div class="grid">
+<figure>
+<svg viewBox="0 0 680 390" role="img" aria-labelledby="drawing desc">
+<title id="drawing">Paths of one emitted pulse to one receiver</title>
+<desc id="desc">The blue pair travels directly or via the surface. The orange pair bounces off the bottom and may also hit the surface. All four arrive from one event.</desc>
+<rect x="0" y="0" width="680" height="360" rx="10" fill="var(--water)"/>
+<rect x="0" y="350" width="680" height="40" fill="var(--sand)"/>
+<path d="M0 40H680" stroke="var(--blue)" opacity=".45"/>
+<path d="M0 350H680" stroke="var(--tan)" opacity=".55"/>
+<text x="16" y="28">Surface</text><text x="16" y="378">Bottom</text>
+<path id="direct" class="direct" d="M80 210.55L580 80"/>
+<path id="surface" class="direct reflect" d="M80 210.55L485 40L580 80"/>
+<g id="bottom-group">
+<path id="bottom" class="via" d="M80 210.55L250 350L580 80"/>
+<path id="both" class="via reflect" d="M80 210.55L222 350L539 40L580 80"/>
+</g>
+<circle id="origin" cx="80" cy="210.55" r="9" fill="var(--ink)" stroke="var(--page)" stroke-width="3"/>
+<circle cx="580" cy="80" r="9" fill="var(--page)" stroke="var(--ink)" stroke-width="4"/>
+<text x="655" y="114" text-anchor="end">Receiver</text>
+<text id="source-name" x="11" y="243">Source</text>
+</svg>
+<div class="legend"><b class="a">Direct pair</b><b class="b" id="via-label">Bottom pair</b></div>
+<figcaption class="small" id="caption">Each dashed path includes a surface reflection, which reverses the pulse in this model. Four of the six simulated paths are shown.</figcaption>
+<div class="range"><label for="pulse"><span>Emission <output id="counter" for="pulse">1 of 10</output></span><span id="depth">Depth 170.55 m</span></label>
+<input id="pulse" type="range" min="1" max="10" step="1" value="1" aria-label="Emission number">
+<small>Change the pulse number to see how travel times vary. Delays are measured from the first arrival of that pulse.</small></div>
+</figure>
+<aside aria-live="polite">
+<div class="over">Apparent paired forecasts</div>
+<div id="score">6 false pairs</div>
+<p id="reason">The apparent time offset drifts as the source moves. Two paths clear the timing checks even though both carry the same emissions.</p>
+<h2>When the pulse arrives</h2>
+<table aria-label="Four arrival times"><tbody>
+<tr class="a"><th>Direct</th><td>0 ms</td></tr>
+<tr class="a"><th>Via the surface</th><td id="ts">17.18 ms</td></tr>
+<tr class="b"><th>Via the bottom</th><td id="tb">86.33 ms</td></tr>
+<tr class="b"><th>Bottom, then surface</th><td id="tbs">121.95 ms</td></tr>
+</tbody></table>
+<p class="small" id="extra"></p>
+</aside>
+</div>
+<div class="note"><p><strong>Why timing can mislead.</strong> The detector checks for a regular rhythm and a consistent echo. The moving-source example supplies two such rhythms with no shared arrival times. Comparing the pulse shapes flagged all six apparent pairs as possible copies.</p>
+<p>These six cases overlap. They come from ten original pulses on one simulated trajectory. They do not establish the number, identity or behavior of animals in a real recording.</p></div>
+<details><summary>Assumptions and what could break the result</summary>
+<p>We deliberately chose a flat 310 m water column, a source 500 m away horizontally, a 40 m receiver depth, a sound speed of 1,500 m/s and a downward source speed of 3 m/s. Surface and bottom pressure factors were −0.9 and +0.55. The calculation treats reflections as scaled copies. Real reflections can differ substantially.</p>
+<p>The counts are from three fixed detector runs on the full sequence. This display recalculates the arrival times for each emission from the corresponding geometry at 256,000 samples per second. No audio plays. The detector also included two later paths that start with a surface reflection and then reach the bottom.</p>
+<p>At 310 m, excluding source arrivals within the previous 100 ms removes all six pairs. At 335 m, one constructed pair passed that additional guard. A result close to a cutoff can change with small changes to depth or timing. The original forecast of a 10 ms shift failed on the principal simulation.</p>
+</details>
+<footer>Receiver geometry demonstration · 20 December 2026 · <a href="https://github.com/DenisSergeevitch/whales2human/pull/188" target="_blank" rel="noopener noreferrer">Original timing question</a> · <a href="https://acoustics.asn.au/conference_proceedings/AASNZ2006/papers/p43.pdf" target="_blank" rel="noopener noreferrer">Wilmut &amp; Chapman, method of images</a></footer>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const modes = {
+ moving:["6 false pairs","The apparent time offset drifts as the source moves. Two paths clear the timing checks even though both carry the same emissions."],
+ still:["0 false pairs","Two path families remain. Their offset stays fixed, so the test rejects them as possible duplicates."],
+ none:["0 false pairs","The direct sound and its surface echo remain. There is no second path family to pair with them."]
+};
+let mode="moving";
+function show(){
+ const i=Number(el("pulse").value)-1, H=310, R=500, d=40;
+ const z=mode==="still"?180:180+(i-4.5)*2.1;
+ const y0=40+z, emit="M80 "+y0;
+ const bottom=mode!=="none";
+ el("counter").textContent=(i+1)+" of 10";
+ el("depth").textContent="Depth "+z.toFixed(2)+" m";
+ el("origin").setAttribute("cy",y0);
+ el("source-name").setAttribute("y",y0+36);
+ el("direct").setAttribute("d",emit+"L580 80");
+ el("surface").setAttribute("d",emit+"L"+(80+R*z/(z+d))+" 40L580 80");
+ el("bottom").setAttribute("d",emit+"L"+(80+R*(H-z)/(2*H-z-d))+" 350L580 80");
+ el("both").setAttribute("d",emit+"L"+(80+R*(H-z)/(2*H-z+d))+" 350L"+(80+R*(2*H-z)/(2*H-z+d))+" 40L580 80");
+ el("bottom-group").style.display=bottom?"":"none";el("via-label").hidden=!bottom;
+ el("desc").textContent=bottom?"Blue paths go directly or via the surface. Orange paths also touch the bottom. All start from one source.":"Only the direct path and surface reflection remain.";
+ el("caption").textContent=bottom?"Each dashed path includes a surface reflection, which reverses the pulse in this model. Four of the six simulated paths are shown.":"Only two paths are modeled here. The dashed path includes a surface reflection.";
+ const t=v=>Math.round(256000*(2+.7*i+Math.hypot(R,v)/1500));
+ const [a,b,c,e]=[z-d,z+d,2*H-z-d,2*H-z+d].map(t);
+ const ms=n=>(n/256).toFixed(2)+" ms";
+ el("ts").textContent=ms(b-a);
+ el("tb").textContent=bottom?ms(c-a):"—";el("tbs").textContent=bottom?ms(e-a):"—";
+ el("extra").textContent=bottom?"The echoes follow their respective arrivals by "+ms(b-a)+" and "+ms(e-c)+".":"The one remaining echo follows by "+ms(b-a)+".";
+ el("score").textContent=modes[mode][0];el("reason").textContent=modes[mode][1];
+}
+for(const b of document.querySelectorAll("[data-mode]"))b.addEventListener("click",()=>{
+ mode=b.dataset.mode;
+ for(const other of document.querySelectorAll("[data-mode]"))other.setAttribute("aria-pressed",String(other===b));
+ show();
+});
+el("pulse").addEventListener("input",show);show();
+</script></body></html>
