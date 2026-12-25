@@ -1,6 +1,6 @@
 middle echo error of whales nearer than 1 km, degrees: ble384 -0.18 (107 whales), ble705 -0.02 (79 whales), ble508 -1.31 (42 whales), ble501 -0.17 (29 whales)
 mean echo error by h, what one unit of bend does to the echo: 0 to 1 deg -0.39 (172), 1 to 2 deg -0.19 (1065), 2 to 3 deg +0.12 (1397), 3 to 4 deg +1.08 (795), 4 to 6 deg +2.07 (303)
-line through zero, as planned: one depth, the other error +0.315 (+0.221 to +0.428; widened +0.217 to +0.433); trace -2.279 (-3.084 to -1.497; widened -3.120 to -1.462); HOLDS, widened HOLDS
-line with a free start for each recorder: starts -1.4 -1.5 -2.7 -1.2 deg; one depth, the other error +0.144 (+0.053 to +0.237; widened +0.049 to +0.241); trace -1.755 (-3.004 to -0.718; widened -3.061 to -0.672); HOLDS, widened HOLDS
-curve through zero, no free start: one depth, the other error +0.195 (+0.111 to +0.291; widened +0.107 to +0.296); trace -1.772 (-2.921 to -0.802; widened -2.973 to -0.758); HOLDS, widened HOLDS
-curve with a free start for each recorder: starts -0.2 -0.3 -1.6 -0.1 deg; one depth, the other error +0.153 (+0.069 to +0.245; widened +0.065 to +0.249); trace -1.534 (-2.740 to -0.553; widened -2.794 to -0.509); HOLDS, widened HOLDS
+line through zero, as planned: one depth, the other error +0.226 (+0.158 to +0.307; widened +0.155 to +0.311); trace -2.279 (-3.084 to -1.497; widened -3.120 to -1.462); HOLDS, widened HOLDS
+line with a free start for each recorder: starts -1.4 -1.5 -2.7 -1.2 deg; one depth, the other error +0.111 (+0.041 to +0.182; widened +0.038 to +0.185); trace -1.755 (-3.004 to -0.718; widened -3.061 to -0.672); HOLDS, widened HOLDS
+curve through zero, no free start: one depth, the other error +0.149 (+0.085 to +0.223; widened +0.082 to +0.227); trace -1.772 (-2.921 to -0.802; widened -2.973 to -0.758); HOLDS, widened HOLDS
+curve with a free start for each recorder: starts -0.2 -0.3 -1.6 -0.1 deg; one depth, the other error +0.118 (+0.053 to +0.189; widened +0.050 to +0.192); trace -1.534 (-2.740 to -0.553; widened -2.794 to -0.509); HOLDS, widened HOLDS

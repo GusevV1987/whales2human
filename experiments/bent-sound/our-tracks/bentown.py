@@ -135,7 +135,7 @@ def elsewhere(without=()):
 def match(A, B):
     """whales of the same recording in both, after one turn or mirror for all. Bearing and distance only"""
     ia, ib = [], []
-    for f in set(A.file) & set(B.file):
+    for f in sorted(set(A.file) & set(B.file)):
         x, y = np.flatnonzero(A.file == f), np.flatnonzero(B.file == f); p = np.array([(u, v) for u in x for v in y]); ia += list(p[:, 0]); ib += list(p[:, 1])
     ia, ib = np.array(ia), np.array(ib); g = abs(np.log(A.r[ia] / B.r[ib])) < np.log(1.25); ia, ib = ia[g], ib[g]; best = (0,)
     for m in (1, -1):
@@ -143,7 +143,7 @@ def match(A, B):
             n = (abs((m * A.a[ia] + turn - B.a[ib] + 180) % 360 - 180) <= 5).sum()
             if n > best[0]: best = n, m, turn
     d = abs((best[1] * A.a[ia] + best[2] - B.a[ib] + 180) % 360 - 180); out, ua, ub = [], set(), set()
-    for q in np.argsort(d):
+    for q in np.argsort(d, kind='stable'):
         if d[q] <= 5 and ia[q] not in ua and ib[q] not in ub: out.append((ia[q], ib[q])); ua.add(ia[q]); ub.add(ib[q])
     return np.array(out), best
 

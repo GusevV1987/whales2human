@@ -3,7 +3,7 @@ Blake Escarpment: 671 and 672 whales, 481 in both (turn 57, mirror -1), 40 days
     echo error as it stands                  +0.892 (+0.848 to +0.926; widened +0.842 to +0.931)
     less recorder, distance, bearing         +0.897 (+0.853 to +0.930; widened +0.848 to +0.934)
     own depth taken out too                  +0.849 (+0.787 to +0.904; widened +0.779 to +0.911)
-    depth less recorder, distance, bearing   +0.859 (+0.798 to +0.920; widened +0.790 to +0.927)
+    depth less recorder, distance, bearing   +0.858 (+0.795 to +0.920; widened +0.787 to +0.927)
 Savannah Deep and Wilmington: 584 and 667 whales, 69 in both (turn 93, mirror -1), 20 days
     echo error as it stands                  +0.811 (+0.578 to +0.906; widened +0.522 to +0.929)
     less recorder, distance, bearing         +0.722 (+0.449 to +0.844; widened +0.384 to +0.873)
