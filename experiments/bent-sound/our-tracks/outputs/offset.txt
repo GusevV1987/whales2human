@@ -1,0 +1,73 @@
+ours, Blake Escarpment
+  usual bend as planned     : ble -0.02
+     trace -1.186 (-1.905 to -0.541; widened -2.043 to -0.417)
+     less the water: as the depths show it +0.281 (+0.169 to +0.401; widened +0.148 to +0.425)
+                     by the rays           +0.302 (+0.171 to +0.472; widened +0.146 to +0.504)
+     spread of the bend +0.354 (+0.216 to +0.513; widened +0.190 to +0.544) -> HOLDS; widened HOLDS
+     one depth, the other error +0.239 (+0.039 to +0.570; widened +0.001 to +0.633)
+  usual bend with a constant: ble +0.39, constants -1.0 deg
+     trace -1.068 (-1.940 to -0.013; widened -2.107 to +0.189)
+     less the water: as the depths show it +0.306 (+0.190 to +0.433; widened +0.168 to +0.457)
+                     by the rays           +0.312 (+0.183 to +0.483; widened +0.159 to +0.516)
+     spread of the bend +0.319 (+0.200 to +0.455; widened +0.177 to +0.481) -> HOLDS; widened HOLDS
+     one depth, the other error +0.178 (-0.014 to +0.476; widened -0.050 to +0.533)
+     usual bend with a constant, 95%: [0.11 0.62]
+#3136, Blake Escarpment, all four recorders
+  usual bend as planned     : ble +0.22
+     trace -2.279 (-3.084 to -1.497; widened -3.120 to -1.462)
+     less the water: as the depths show it +0.396 (+0.315 to +0.492; widened +0.311 to +0.497)
+                     by the rays           +0.459 (+0.385 to +0.546; widened +0.382 to +0.550)
+     spread of the bend +0.327 (+0.283 to +0.384; widened +0.281 to +0.387) -> HOLDS; widened HOLDS
+     one depth, the other error +0.315 (+0.221 to +0.428; widened +0.217 to +0.433)
+  usual bend with a constant: ble +0.82, constants -1.4 -1.5 -2.7 -1.2 deg
+     trace -1.755 (-3.004 to -0.718; widened -3.061 to -0.672)
+     less the water: as the depths show it +0.442 (+0.356 to +0.537; widened +0.353 to +0.541)
+                     by the rays           +0.463 (+0.389 to +0.551; widened +0.386 to +0.554)
+     spread of the bend +0.269 (+0.223 to +0.331; widened +0.221 to +0.333) -> HOLDS; widened HOLDS
+     one depth, the other error +0.144 (+0.053 to +0.237; widened +0.049 to +0.241)
+     usual bend with a constant, 95%: [0.69 0.9 ]
+#3136, the recordings of ours
+  usual bend as planned     : ble +0.01
+     trace -0.770 (-1.542 to +0.429; widened -1.690 to +0.658)
+     less the water: as the depths show it +0.227 (+0.110 to +0.355; widened +0.088 to +0.380)
+                     by the rays           +0.214 (+0.095 to +0.357; widened +0.072 to +0.384)
+     spread of the bend +0.300 (+0.218 to +0.426; widened +0.203 to +0.451) -> HOLDS; widened HOLDS
+     one depth, the other error +0.165 (-0.043 to +0.414; widened -0.083 to +0.462)
+  usual bend with a constant: ble +0.49, constants -1.2 deg
+     trace -0.575 (-1.463 to +0.654; widened -1.633 to +0.889)
+     less the water: as the depths show it +0.237 (+0.118 to +0.366; widened +0.096 to +0.391)
+                     by the rays           +0.219 (+0.100 to +0.361; widened +0.077 to +0.388)
+     spread of the bend +0.275 (+0.203 to +0.395; widened +0.189 to +0.417) -> HOLDS; widened HOLDS
+     one depth, the other error +0.108 (-0.089 to +0.338; widened -0.127 to +0.382)
+     usual bend with a constant, 95%: [0.24 0.7 ]
+#3136, elsewhere
+  usual bend as planned     : sav +0.45; wil +1.80
+     trace -0.045 (-0.543 to +1.088; widened -0.570 to +1.148)
+     less the water: as the depths show it +0.433 (+0.266 to +0.575; widened +0.257 to +0.582)
+                     by the rays           +0.366 (+0.165 to +0.539; widened +0.154 to +0.548)
+     spread of the bend +0.538 (+0.294 to +0.816; widened +0.281 to +0.831) -> HOLDS; widened HOLDS
+     one depth, the other error -0.033 (-0.198 to +0.154; widened -0.207 to +0.164)
+  usual bend with a constant: sav +0.35, constants +0.3 +0.1 -0.1 +0.6 deg; wil +0.27, constants +1.8 +1.6 +1.1 +1.8 deg
+     trace -0.181 (-0.821 to +0.766; widened -0.855 to +0.816)
+     less the water: as the depths show it +0.431 (+0.265 to +0.572; widened +0.256 to +0.579)
+                     by the rays           +0.367 (+0.166 to +0.539; widened +0.155 to +0.548)
+     spread of the bend +0.536 (+0.282 to +0.813; widened +0.269 to +0.828) -> HOLDS; widened HOLDS
+     one depth, the other error +0.028 (-0.144 to +0.224; widened -0.153 to +0.234)
+ours, elsewhere
+  usual bend as planned     : sav +0.61; wil +1.62
+     trace -0.070 (-84.881 to +2.493; widened -90.692 to +2.669)
+     less the water: as the depths show it +0.180 (-392608.961 to +0.372; widened -419505.518 to +0.386)
+                     by the rays           +0.095 (-0.196 to +0.354; widened -0.216 to +0.371)
+     spread of the bend +0.488 (+0.000 to +0.862; widened -0.033 to +0.887) -> THE WATER CAN DO IT; widened THE WATER CAN DO IT
+     one depth, the other error -0.005 (-0.122 to +0.123; widened -0.130 to +0.132)
+  usual bend with a constant: sav +0.62, constants -0.3 -0.1 -1.2 +0.4 deg; wil +0.40, constants +1.5 +0.9 +1.0 +1.6 deg
+     trace -0.073 (-7.597 to +3.244; widened -8.112 to +3.472)
+     less the water: as the depths show it +0.180 (-249314.500 to +0.368; widened -266394.354 to +0.381)
+                     by the rays           +0.092 (-0.196 to +0.351; widened -0.216 to +0.368)
+     spread of the bend +0.497 (+0.000 to +0.870; widened -0.034 to +0.896) -> THE WATER CAN DO IT; widened THE WATER CAN DO IT
+     one depth, the other error +0.023 (-0.113 to +0.176; widened -0.123 to +0.187)
+made-up worlds, each whale at its own depth, 100: one depth, the other error, as in the planned program
+  ours, Blake Escarpment: constant error +0.00 deg: likeness -0.15 (95% of worlds -0.29 to -0.02), trace +1.29; seen +0.24
+  ours, Blake Escarpment: constant error -1.81 deg: likeness -0.01 (95% of worlds -0.14 to +0.12), trace +0.17; seen +0.24
+  #3136, Blake Escarpment: constant error +0.00 deg: likeness -0.13 (95% of worlds -0.20 to -0.06), trace +1.71; seen +0.32
+  #3136, Blake Escarpment: constant error -1.58 deg: likeness +0.04 (95% of worlds -0.02 to +0.13), trace -0.22; seen +0.32

@@ -1,0 +1,22 @@
+#3136, escarpment: 5374 pairs on 94 days, effective 29.0
+    likeness of the depths                 +0.474 (+0.399 to +0.561; widened +0.396 to +0.565)
+    less the water as the depths show it   +0.396 (+0.315 to +0.492; widened +0.311 to +0.497)
+    less the water by the rays             +0.459 (+0.385 to +0.546; widened +0.382 to +0.550)
+    spread of the bend                     +0.327 (+0.283 to +0.384; widened +0.281 to +0.387)
+    its trace in the depths, 1 by the rays -2.279 (-3.084 to -1.497; widened -3.120 to -1.462)
+    -> HOLDS; with widened intervals HOLDS
+    echo errors of two whales              +0.453 (+0.358 to +0.556; widened +0.354 to +0.561)
+    one whale's depth, the other's error   +0.258 (+0.192 to +0.342; widened +0.189 to +0.346)
+    the same, own depth taken out of error +0.067 (-0.004 to +0.140; widened -0.007 to +0.143)
+    echo errors, own depth taken out       +0.405 (+0.294 to +0.522; widened +0.289 to +0.528)
+#3136, elsewhere: 344 pairs on 45 days, effective 25.0
+    likeness of the depths                 +0.433 (+0.272 to +0.584; widened +0.264 to +0.592)
+    less the water as the depths show it   +0.433 (+0.266 to +0.575; widened +0.257 to +0.582)
+    less the water by the rays             +0.366 (+0.165 to +0.539; widened +0.154 to +0.548)
+    spread of the bend                     +0.538 (+0.294 to +0.816; widened +0.281 to +0.831)
+    its trace in the depths, 1 by the rays -0.045 (-0.543 to +1.088; widened -0.570 to +1.148)
+    -> HOLDS; with widened intervals HOLDS
+    echo errors of two whales              +0.367 (+0.142 to +0.531; widened +0.130 to +0.540)
+    one whale's depth, the other's error   +0.040 (-0.063 to +0.159; widened -0.068 to +0.165)
+    the same, own depth taken out of error -0.004 (-0.100 to +0.100; widened -0.105 to +0.106)
+    echo errors, own depth taken out       +0.357 (+0.143 to +0.525; widened +0.131 to +0.534)

@@ -1,0 +1,7 @@
+whales: B 671, E 584, T 672
+Blake Escarpment: spread of the bend by our echoes 0.35
+  depths of whales of other days: plain +0.01, less the water +0.01 and -0.00, bend 0.31, trace +0.25 | HOLDS 2% (widened 2%), WEAKENED 0% (widened 0%), THE WATER CAN DO IT 98% (widened 98%)
+  each whale at its own depth: plain +0.35, less the water +0.29 and +0.32, bend 0.34, trace +1.39 | HOLDS 90% (widened 86%), WEAKENED 1% (widened 0%), THE WATER CAN DO IT 9% (widened 14%)
+Savannah Deep and Wilmington: spread of the bend by our echoes 0.49
+  depths of whales of other days: plain -0.01, less the water -0.03 and -0.04, bend 0.33, trace +0.59 | HOLDS 0% (widened 0%), WEAKENED 0% (widened 0%), THE WATER CAN DO IT 100% (widened 100%)
+  each whale at its own depth: plain +0.23, less the water +0.22 and +0.20, bend 0.35, trace +0.53 | HOLDS 44% (widened 42%), WEAKENED 0% (widened 0%), THE WATER CAN DO IT 56% (widened 58%)
